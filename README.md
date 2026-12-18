@@ -91,7 +91,7 @@ All components are interconnected through the top-level module, which coordinate
 
 ### System Architecture Diagram
 
-<!-- sys architecture diagram -->
+<img width="758" height="402" alt="Screenshot 2026-12-17 175126" src="https://github.com/user-attachments/assets/b6dd3367-e638-47c1-816d-06b7fa8d6200" />
 
 ### Module Overview
 
