@@ -54,8 +54,6 @@ Throughout gameplay, the ball controller continuously processes acceleration mea
 
 The level is completed when the ball crosses the designated exit located at the bottom-right region of the maze. This event triggers the generation of a new maze and returns the ball to its starting position. The process repeats, providing continuous gameplay with different maze layouts.
 
-
-
 ---
 
 ## Hardware and Software Requirements
@@ -78,7 +76,8 @@ The level is completed when the ball crosses the designated exit located at the 
 
 The Nexys A7 was selected because it provides the necessary hardware peripherals for implementing the game without requiring additional external sensors or controllers. Its onboard accelerometer serves as the primary gameplay input, while the VGA interface provides the graphical output. The onboard LEDs are also used to visualize acceleration measurements during operation and development.
 
-<!-- insert videoooo -->
+
+https://github.com/user-attachments/assets/dd03faf6-1d15-4941-b8e8-e5682603fe1b
 
 ---
 
