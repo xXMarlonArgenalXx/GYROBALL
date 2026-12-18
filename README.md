@@ -625,7 +625,7 @@ validation, and final functionality of the project.
 - [Analog Devices ADXL362 Accelerometer Documentation](https://www.analog.com/en/products/adxl362.html)
 - [AMD Vivado Design Suite](https://www.amd.com/en/products/software/adaptive-socs-and-fpgas/vivado.html)
 - OpenAI ChatGPT — Development assistance, troubleshooting, code suggestions, and documentation formatting.
-
+- [Maze Generation: Growing Tree algorithm](https://weblog.jamisbuck.org/2011/1/27/maze-generation-growing-tree-algorithm)
 ---
 
 <p align="center">
