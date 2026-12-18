@@ -503,12 +503,6 @@ The following table identifies the primary functional behaviors used to evaluate
 | Level regeneration | A new maze is generated and the ball returns to its starting position. |
 | System reset | The system returns to its initialization sequence. |
 
-### Live Demonstration
-
-<!-- videooo -->
-
-<!-- pics of game play -->
-
 ---
 
 ## Challenges Encountered and Solutions
